@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ImpactSwift Consult</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">IS</div>
+    <div class="title">IMPACTSWIFT CONSULT <span class="badge">Premium</span></div>
+    <nav class="nav">
+      <button onclick="scrollToSection('home')">Home</button>
+      <button onclick="scrollToSection('insights')">Insights</button>
+      <button onclick="scrollToSection('about')">About Us</button>
+      <button onclick="scrollToSection('services')">Services</button>
+      <button onclick="scrollToSection('contact')" class="cta">Work With Us</button>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section hero">
+    <h1>Empowering Excellence. Igniting Impact.</h1>
+    <p>We transform ideas into tangible success through expert-crafted academic, business, and research solutions.</p>
+    <div class="hero-buttons">
+      <button onclick="scrollToSection('insights')">Explore Our Insights</button>
+      <button onclick="scrollToSection('contact')" class="outline">Work With Us</button>
+    </div>
+
+    <div class="filter-section">
+      <select id="programmeSelect" onchange="updateTopics()">
+        <!-- Options injected by JS -->
+      </select>
+      <input type="text" id="searchBox" oninput="updateTopics()" placeholder="Search topics..."/>
+    </div>
+    <div class="topics">
+      <h3>Sample Research Topics</h3>
+      <ul id="topicsList"></ul>
+    </div>
+  </section>
+
+  <!-- Insights -->
+  <section id="insights" class="section bg-offwhite">
+    <h2>Insights</h2>
+    <p>Actionable intelligence, research briefs, and thought leadership to help you decide with confidence.</p>
+    <div class="card-grid">
+      <div class="card">The Future of Artificial Intelligence</div>
+      <div class="card">Economic Momentum 2025</div>
+      <div class="card">Strategies for Effective Leadership</div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>We bridge the gap between knowledge and success...</p>
+    <ul class="values-list">
+      <li>Expert-curated resources</li>
+      <li>Impact-driven solutions</li>
+      <li>Personalized approach</li>
+    </ul>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section bg-offwhite">
+    <h2>Services</h2>
+    <div class="card-grid">
+      <div class="card">Academic & Research Resources</div>
+      <div class="card">Business & Financial Solutions</div>
+      <div class="card">Training & Consulting</div>
+      <div class="card">Data & Technology Services</div>
+    </div>
+    <div class="cta-card">
+      <h3>Need a custom solution?</h3>
+      <button onclick="scrollToSection('contact')">Let’s Build It Together</button>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Name" required/>
+      <input type="email" placeholder="Email" required/>
+      <input type="text" placeholder="Service Interest"/>
+      <textarea rows="5" placeholder="Your message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> IMPACTSWIFT CONSULT. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
